@@ -32,4 +32,4 @@ Do not install or boot an image if verification fails.
 - Nightjar guide: https://fleet.novacode.win/nightjar/
 - iBox guide: https://fleet.novacode.win/ibox/
 
-The source repository remains private. This repository is the public binary distribution channel only.
+The source repository is public at https://github.com/ebk1996/nightjar_os. This repository is the public binary distribution channel only.
